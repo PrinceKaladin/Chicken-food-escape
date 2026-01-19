@@ -1,0 +1,12 @@
+
+com.ChickenFoodEscape.ChickenFoodEscapeCorp
+Chicken Food Escape
+
+alias: escape
+password: escape
+alias-password: escape
+
+
+
+
+https://docs.google.com/document/d/1ghPVXPNU0YRXk-5cbAMs4gUFudPZVLzi4yIxn-NMwC0/edit?usp=sharing
